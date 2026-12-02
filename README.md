@@ -15,7 +15,6 @@ I'm a final-year Information Systems student at Universitas Indonesia, working o
 - **[Docusense](https://github.com/farrelrp/Docusense)** · Microsoft Edge extension that parses PDF layouts and describes figures so visually impaired students can read academic papers. 2nd at Microsoft AI for Accessibility.
 - **[PINK-MVAN](https://drive.google.com/file/d/1rZxZFWfazoDvzvbOxByuY1L4X_vTPAbl/view?usp=sharing)** · Multi-view mammography model for breast cancer detection. Distilled and quantized to 0.059 MB, 8× faster on CPU. 1st at GEMASTIK XVIII.
 - **[ristek.link](https://ristek.link)** · Link shortener with custom domains and QR generation. 4,000+ users and 15,000+ links.
-- **[StudyTurtle](https://github.com/farrelrp/StudyTurtle)** · Turns study PDFs into flashcards.
 
 ### Stack
 
