@@ -2,7 +2,7 @@
 
 AI & product · South Jakarta
 
-I'm a final-year Information Systems student at Universitas Indonesia, working on AI products from prototype to launch. Building is the easy part now. The hard part is figuring out what's worth making, and who actually needs it.
+Final-year Information Systems student at Universitas Indonesia working on AI products.
 
 ### Work
 
